@@ -8,15 +8,17 @@ I'm interested in machine learning, natural language processing, software develo
 
 ### [TrustLens](https://github.com/namanjain-math/trustlens-policy)
 
-A version-aware PDF claim verification system that checks statements against the policy applicable on a given date and provides traceable evidence.
+A date-aware PDF claim verification system that checks statements
+against the applicable policy edition and provides page-level evidence.
 
 - Combines semantic retrieval, natural language inference and rule-based reasoning.
 - Reduced NLI evaluations by 58.97% while preserving all verdicts across 24 evaluation cases.
-- Achieved 83.33% accuracy and 0.847 weighted F1 on the same fictional policy benchmark.
+- Achieved 83.33% accuracy and 0.847 weighted F1 on a fictional policy benchmark.
+- Deployed a public web application supporting custom PDF uploads and three verification modes.
 
-**Built with** Python, FastAPI, Streamlit, SQLite and Sentence Transformers.
+**Built with** Python, FastAPI, Streamlit, SQLite, PyTorch and Sentence Transformers.
 
-[Live Demo](https://namanjain-math.github.io/trustlens-policy/) · [Source Code](https://github.com/namanjain-math/trustlens-policy)
+[Live Application](https://trustlens-policy-ai.streamlit.app/) · [Interactive Demo](https://namanjain-math.github.io/trustlens-policy/) · [Source Code](https://github.com/namanjain-math/trustlens-policy)
 
 ### [PaperPath](https://github.com/namanjain-math/PaperPath)
 
